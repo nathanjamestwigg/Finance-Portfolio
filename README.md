@@ -28,4 +28,4 @@ Incoming Accounting & Finance student at Durham University.
 
 ## Contact
 
-LinkedIn: [nathantwigg20](https://www.linkedin.com/in/nathantwigg20_)
+LinkedIn:[ [nathantwigg20](https://www.linkedin.com/in/nathantwigg20_)](https://www.linkedin.com/in/nathantwigg20?utm_source=share_via&utm_content=profile&utm_medium=member_ios)
