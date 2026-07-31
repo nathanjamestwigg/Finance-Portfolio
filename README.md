@@ -15,7 +15,11 @@ Incoming BSc Accounting & Finance student at Durham University with an interest 
 
 
 
+## Repository Structure
+— Equity Research
+— Financial Models
+— Industry Reports
+— Resources
 
 ## Contact
-
 LinkedIn:(https://www.linkedin.com/in/nathantwigg20?utm_source=share_via&utm_content=profile&utm_medium=member_ios)
