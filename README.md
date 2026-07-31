@@ -1,7 +1,7 @@
 # Finance-Portfolio
 # Nathan Twigg
 
-Incoming Accounting & Finance student at Durham University.
+Incoming BSc Accounting & Finance student at Durham University with an interest in investment banking, equity research and corporate finance. This repository documents my financial modelling, valuation and company research projects as I develop my technical skills.
 
 ## Interests
 
@@ -11,12 +11,9 @@ Incoming Accounting & Finance student at Durham University.
 - Valuation
 - Corporate Finance
 
-## Current Projects
+## Featured Projects
 
-- Microsoft Equity Research
-- Visa Equity Research
-- Broadcom Equity Research
-- AI Infrastructure Industry Report
+
 
 ## Technical Skills
 
