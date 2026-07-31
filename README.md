@@ -15,13 +15,6 @@ Incoming BSc Accounting & Finance student at Durham University with an interest 
 
 
 
-## Technical Skills
-
-- Excel
-- Accounting
-- Corporate Finance
-- Financial Statement Analysis
-- Business Valuation
 
 ## Contact
 
