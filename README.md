@@ -17,8 +17,11 @@ Incoming BSc Accounting & Finance student at Durham University with an interest 
 
 ## Repository Structure
 — Equity Research
+
 — Financial Models
+
 — Industry Reports
+
 — Resources
 
 ## Contact
