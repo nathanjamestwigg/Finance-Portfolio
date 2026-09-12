@@ -2,7 +2,7 @@
 
 # Nathan Twigg
 
-Incoming BSc Accounting & Finance (Year Abroad) student at Durham University with a strong interest in investment banking, equity research, valuation and financial modelling.
+Incoming BSc Accounting & Finance (Year Abroad) student at The University of York with a strong interest in investment banking, equity research, valuation and financial modelling.
 
 This repository documents my progress as I develop technical finance skills through structured learning, financial modelling and original equity research. The aim is to build a portfolio of professional-quality financial analysis throughout university.
 
